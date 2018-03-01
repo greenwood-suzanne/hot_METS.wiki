@@ -1,5 +1,5 @@
 
-                                ****Modeling the Epidemiologic Transition Study****
+                   ****Modeling the Epidemiologic Transition Study****
 
 
 
