@@ -1,0 +1,10 @@
+
+** ****Modeling the Epidemiologic Transition Study******
+
+
+
+Researchers at Loyola Stritch School of Medicine have been working on the Modeling the Epidemiologic Transition Study (METS) over 10 years. It is a longitudinal observational study of energy balance and change in body weight, diabetes and cardiovascular disease risk in 2500 individuals of recent African ancestry. 
+
+As the semester project for COMP 383, we will be contributing to the ongoing METS research by building a pipeline for microbiome quantification of 16S rRNA gene sequencing reads and comparison of subject groups.
+
+
