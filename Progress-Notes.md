@@ -23,7 +23,7 @@ Calendar for future progress:
 | Week | Christina | Nat | Suzanne | 
 |:----:|:--:|:---:|:---:|
 |Feb. 27th | Contribute to Wiki/ fork repo | Contribute to Wiki /fork repo| Contribute to Wiki/ fork repo | 
-|March 13th | Have Dada2 tutorial completed; Help prepare presentation; Give presentation | Have Dada2 tutorial completed; Prepare presentation | Have Dada2 tutorial completed; Contribute to presentation preparation | 
+|March 13th | Have Dada2 tutorial completed; Help prepare presentation | Have Dada2 tutorial completed; Prepare presentation; ; Give presentation | Have Dada2 tutorial completed; Contribute to presentation preparation | 
 |March 20th | . | . | . | 
 |March 27th | . | . | . |
 |April 3rd | . | . | . |
