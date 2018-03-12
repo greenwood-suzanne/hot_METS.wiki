@@ -3,7 +3,7 @@
 This week, the group is working through the Dada2 tutorial. 
 
 Dada2 is an R package and pipeline for analyzing raw sequencing data like that we are working with. 
-According to the documentation, typical workflow proceeds according to the following steps:
+According to the documentation, Dada2 workflow proceeds according to the following steps:
 
 1. Filter and trim
 2. Dereplicate
