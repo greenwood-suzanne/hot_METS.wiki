@@ -23,9 +23,10 @@ Calendar for future progress:
 | Week | Christina | Nat | Suzanne | 
 |:----:|:--:|:---:|:---:|
 |Feb. 27th | Contribute to Wiki/ fork repo | Contribute to Wiki /fork repo| Contribute to Wiki/ fork repo | 
-|March 13th | Have Dada2 tutorial completed; Help prepare presentation | Have Dada2 tutorial completed; Prepare presentation;  Give presentation | Have Dada2 tutorial completed; Contribute to presentation preparation | 
-|March 20th | . | . | . | 
-|March 27th | . | . | . |
+|March 13th | Help prepare presentation | Prepare presentation;  Give presentation |Contribute to presentation preparation | 
+|March 20th | Complete Dada2 Tutorial w/ MiSeq SOP data | Complete Dada2 Tutorial w/ MiSeq SOP data | Complete Dada2 Tutorial w/ MiSeq SOP data | 
+--Begin Paired Programming Approach--
+|March 27th | Dada2 workflow w/ METS data | Dada2 workflow w/ METS data | Dada2 workflow w/ METS data |
 |April 3rd | . | . | . |
 |April 10th | . | . | . | 
 |April 17th | . | . | . |
