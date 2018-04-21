@@ -9,7 +9,7 @@ In addition to the sample data, you will need the Pipeline folder containing the
 
 Import this file from GitHub using:
 
-`git clone https://github.com/greenwood-suzanne/hot_METS`
+`git clone https://github.com/greenwood-suzanne/hot_METS.git`
 
 `git fork https://github.com/greenwood-suzanne/hot_METS.git`
 
