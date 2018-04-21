@@ -64,7 +64,7 @@ PNG Files:
 * 	fqual.png: qualilty plot of forward reads before filtering
 * 	Rqual.png: qualilty plot of reverse reads before filtering
 * errF: error rates in forward reads
-*errR: error rates in reverse reads
+* errR: error rates in reverse reads
  
 
 You will notice a new subdirectory "filtered" within your working directory. This contains the filtered files. All of your raw data files are unchanged; all filtering/denoising/dereplicating, etc. was done within the filtered subdirectory. The .txt and .png files above will be found in a subdirectory called Output.
