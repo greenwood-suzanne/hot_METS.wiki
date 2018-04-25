@@ -30,8 +30,7 @@ The pipeline will take in this directory for input and runs through the followin
 
 -Plotting with phyloseq: This portion is still being developed. It will output bar graphs of the taxonomic groups present in our two sample groups: Ghana and US for comparison.
 
-In order to run the pipeline through the command line the correct arguments must be passed using the appropriate flags.
-Part 2 must come before part 3, but part 1 is optional if the user already knows their desired filtering parameters. 
+
 
 ex: `Rscript part1.R -f <your_directory_here>`
 
