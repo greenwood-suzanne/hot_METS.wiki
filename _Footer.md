@@ -1,1 +1,1 @@
- 
+ Luke, Amy. “Modeling the Epidemiologic Transition Study.” Modeling the Epidemiologic Transition Study, 5 Oct. 2016.
