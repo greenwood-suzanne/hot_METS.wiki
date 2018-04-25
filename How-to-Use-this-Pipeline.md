@@ -35,9 +35,12 @@ Part 2 must come before part 3, but part 1 is optional if the user already knows
 
 ex: `Rscript part1.R -f <your_directory_here>`
 
-ex: `Rscript part2.R -f <your_directory> -F <forward_filter_length> -R <reverse_filter_length>  -T a<#nucls_to_trim_from_left>`
+ex: `Rscript part2and3.R -f <your_directory> -F <forward_filter_length> -R <reverse_filter_length>  -T a<#nucls_to_trim_from_left>`
 
-ex: `Rscript part3.R -f <your_directory_here>`
+OR, if running MiSeq_SOP data:
+
+ex: `Rscript part2_miseq.R -f <your_directory> -F <forward_filter_length> -R <reverse_filter_length>  -T a<#nucls_to_trim_from_left>`
+
 
 
 # Results:
@@ -63,8 +66,7 @@ PNG Files:
 * 	filtRqual.png: qualilty plot of reverse reads after filtering
 * 	fqual.png: qualilty plot of forward reads before filtering
 * 	Rqual.png: qualilty plot of reverse reads before filtering
-* errF: error rates in forward reads
-* errR: error rates in reverse reads
+* familybarplot.png: comparison plot of family-level taxonomy
  
 
 You will notice a new subdirectory "filtered" within your working directory. This contains the filtered files. All of your raw data files are unchanged; all filtering/denoising/dereplicating, etc. was done within the filtered subdirectory. The .txt and .png files above will be found in a subdirectory called Output.
