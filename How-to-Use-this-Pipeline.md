@@ -5,7 +5,7 @@ This pipeline can be run either as an Rscript through command line. The required
 
 # To Import from GitHub:
 
-In addition to the sample data, you will need the Pipeline folder containing the 3 R scripts that make up the pipeline.  
+In addition to the sample data, you will need the Sample_Pipeline (or Mets Pipeline) folder containing the 2 R scripts that make up the pipeline.  
 
 Import this file from GitHub using:
 
@@ -34,7 +34,7 @@ The pipeline will take in this directory for input and runs through the followin
 
 ex: `Rscript part1.R -f <your_directory_here>`
 
-ex: `Rscript part2and3.R -f <your_directory> -F <forward_filter_length> -R <reverse_filter_length>  -T a<#nucls_to_trim_from_left>`
+ex: `Rscript part2.R -f <your_directory> -F <forward_filter_length> -R <reverse_filter_length>  -T a<#nucls_to_trim_from_left>`
 
 OR, if running MiSeq_SOP data:
 
